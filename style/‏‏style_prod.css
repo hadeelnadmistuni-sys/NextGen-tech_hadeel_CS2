@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    height: 100%;
+  }
+  
+  body{
+    font-family: 'Cairo', sans-serif;
+    background-color: #f3efed;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    text-align: center;
+  }
+  
+  header{
+    background-image: linear-gradient(30deg,#F7EC83,#e6a43b);
+    text-align: center;
+    padding: 20px;
+    color:#fff;
+    font-family: "Oleo Script", system-ui;
+    font-size: 20px;
+  }
+  
+  span{
+    color:#ea8902;
+  }
+  
+  nav{
+    background-color: #ebb86477;
+  }
+  
+  nav ul{
+    display: flex;
+    flex-wrap:wrap;
+    flex-direction: row;
+    justify-content: center;
+    list-style: none;
+  }
+  
+  nav ul li{
+    padding: 15px;
+  }
+  
+  nav ul li a{
+    text-decoration: none;
+    color: #1a1717da;
+    font-weight: bold;
+    font-size: 16px;
+  }
+  
+  nav ul li a:hover{
+    color: #ea8902;
+  }
+  
+  h1{
+    text-align: center;
+  }
+  
+  p{
+    text-align: center;
+  }
+  
+  main {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  .childbord {
+    flex: 1 1 250px;
+    max-width: 30%;
+    background-color: white;
+    border: 2px solid #ea8902;
+    border-radius: 12px;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+  
+  .childbord:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .childbord img {
+    max-width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 10px;
+  }
+  
+  .childbord .name {
+    font-weight: bold;
+    margin: 5px 0;
+    color: #1a1717da;
+  }
+  
+  .childbord .details {
+    color: #ea8902;
+    font-size: 14px;
+  }
+  
+  footer {
+    
+    background-image: linear-gradient(30deg,#F7EC83,#e6a43b);
+    text-align: center;
+    padding: 20px;
+    color:#fff;
+    font-family: "Oleo Script", system-ui;
+    width: 100%;
+    margin-top: auto;
+  }
+  
+  .fooltertxt{
+    text-decoration: none;
+    margin-left: 5px;
+  }
+  
+  .menu-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 10px;
+    color: #1a1717da;
+  }
+  
+  @media (max-width: 768px) {
+    nav ul {
+      display: none;
+      flex-direction: column;
+      width: 100%;
+      background: #ebb86477;
+      text-align: center;
+    }
+  
+    nav ul.show {
+      display: flex;
+    }
+  
+    .menu-toggle {
+      display: block;
+    }
+  }
+  

@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:'cairo' sans-serif;
+    background-color: #f3efed;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    
+}
+header{
+    background-image: linear-gradient(30deg,#F7EC83,#e6a43b);
+    text-align: center;
+    padding: 20px;
+    color:#fff ;
+    font-family: "Oleo Script", system-ui;
+  }
+  span{
+    color:#ea8902 ;
+}
+nav{
+    background-color: #ebb86477 ;
+}
+nav ul{
+    display: flex;  
+    flex-wrap:wrap; 
+    flex-direction: row;  
+    justify-content: center;   
+    list-style: none;  
+   
+}
+nav ul li{
+    padding: 15px;
+    
+}
+nav ul li a{
+    text-decoration: none;
+    color: #1a1717da;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: #ea8902;
+}
+
+table{
+    border-color: #e6a43b;
+    margin: auto;
+
+}
+#p2 {
+
+   color: #8f5606;
+}
+.aboutus{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+    padding : 20px;
+}
+.inaboutus{
+    padding: 30px;
+    border: 2px dotted #e6a43b;
+    border-radius: 10px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.container{            
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content:flex-start;
+    margin: 20px;
+}
+.h4de{
+    color: #ea8902;
+}
+.p4de{
+    color: #ea8902;
+    font-size:xx-large;
+}
+
+aside{
+    
+    flex: 0 0 40%; 
+  
+}
+aside img{
+    width:70%;
+    margin-left: 60px;
+    margin-top: 20px;
+}
+main{
+   
+     flex: 0 0 55%; 
+    margin-top: 60px;
+}
+main h1{
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+main p{
+    text-align: justify; 
+    width: 90%;
+    line-height: 25px;
+}
+main section{
+    margin: 10px 0 0 0;
+}
+#imgs {
+    text-align: center;
+}
+
+#imgs img {
+    max-width: 250px; 
+    display: block;
+    margin: 0 auto;
+}
+footer {
+    background-image: linear-gradient(30deg,#F7EC83,#e6a43b);
+    text-align: center;
+    padding: 20px;
+    color:#fff;
+    font-family: "Oleo Script", system-ui;
+    position: relative;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    margin-top: auto;
+}
+.fooltertxt{
+text-decoration: none ;
+margin-left: 5px;
+}
+p{
+    text-align: center;
+}
+.icon {
+    width: 1em;          
+    height: 1em;        
+    fill: #e6a43b; 
+    vertical-align: middle; 
+    margin-left: 5px;    
+  }
+  

@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #f3efed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+header {
+    background-image: linear-gradient(30deg,#F7EC83,#e6a43b);
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    font-family: "Oleo Script", system-ui;
+}
+
+span {
+    color:#ea8902;
+}
+
+nav {
+    background-color: #ebb86477;
+}
+
+nav ul {
+    display: flex;  
+    flex-wrap: wrap; 
+    flex-direction: row;  
+    justify-content: center;   
+    list-style: none;  
+}
+
+nav ul li {
+    padding: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1a1717da;
+    font-weight: bold ;
+}
+
+nav ul li a:hover {
+    color: #ea8902;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+section {
+    margin: 20px auto;
+    max-width: 800px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+footer {
+    background-image: linear-gradient(30deg,#F7EC83,#e6a43b);
+    text-align: center;
+    padding: 20px;
+    color:#fff;
+    font-family: "Oleo Script", system-ui;
+    position: relative;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    margin-top: auto;
+}
+
+.fooltertxt {
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.lispan {
+    color:#ea8902;
+    font-size: larger;
+}
+
+h1 {
+    text-align: center;
+    color:#ea8902;
+}
+
+li {
+    text-align: center;
+}

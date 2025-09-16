@@ -1,0 +1,52 @@
+body {
+  font-family:'Cairo', sans-serif;
+  background-color: #f3efed;
+}
+header {
+  background-image: linear-gradient(30deg,#F7EC83,#e6a43b);
+  text-align: center;
+  padding: 20px;
+  color:#fff;
+  font-family: "Oleo Script", system-ui;
+}
+header span { color:#ea8902; }
+nav {
+  background-color: #ebb86477;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #1a1717da !important; 
+  font-weight: bold !important;
+}
+nav ul li a:hover {
+  color: #ea8902 !important;
+}
+.card {
+  border: 2px solid #ea8902;
+  border-radius: 15px;
+  backdrop-filter: blur(15px);
+}
+.btn-custom {
+  background-color: #ea8902;
+  border: 1px solid #ffffff94;
+}
+.btn-custom:hover {
+  background-color: #e6a43b;
+  color:#fff;
+}
+a {
+  color: #1a1717da ;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ea8902;
+}
+footer {
+  background-image: linear-gradient(30deg,#F7EC83,#e6a43b);
+  text-align: center;
+  padding: 20px;
+  font-family: "Oleo Script", system-ui;
+  color:#fff;
+  margin-top: 40px;
+}
